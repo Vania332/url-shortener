@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*.log
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# SQLite database
+*.db
+
+# IDE/Editor
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+requirements.txt
